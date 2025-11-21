@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FollowCheck</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>FollowCheck</h1>
+      <p>Find out who is not following back on Instagram.</p>
+    </header>
+
+    <main>
+      <section class="input-section">
+        <div class="input-group">
+          <label for="followingInput">Accounts you follow (A)</label>
+          <textarea
+            id="followingInput"
+            placeholder="One username per line"
+            rows="10"
+          ></textarea>
+          <div class="input-actions">
+            <label class="file-label">
+              <input type="file" id="followingFile" accept="text/plain" />
+              Upload list
+            </label>
+          </div>
+        </div>
+
+        <div class="input-group">
+          <label for="followersInput">Accounts following you (B)</label>
+          <textarea
+            id="followersInput"
+            placeholder="One username per line"
+            rows="10"
+          ></textarea>
+          <div class="input-actions">
+            <label class="file-label">
+              <input type="file" id="followersFile" accept="text/plain" />
+              Upload list
+            </label>
+          </div>
+        </div>
+      </section>
+
+      <section class="controls">
+        <button id="compareBtn">Compare Lists</button>
+        <p id="error" role="alert"></p>
+      </section>
+
+      <section class="results">
+        <div class="result-group">
+          <h2>They don&apos;t follow back (A \ B)</h2>
+          <ul id="notFollowingBack"></ul>
+        </div>
+        <div class="result-group">
+          <h2>You don&apos;t follow back (B \ A)</h2>
+          <ul id="notFollowedBack"></ul>
+        </div>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
